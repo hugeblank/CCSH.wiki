@@ -1,4 +1,4 @@
-As it stands right now CCBash is ludicrously incomplete. The most you can do is `os.execute("./craftOS.sh")`, which will load the WIP CC API environment.
+As it stands right now CCSH is ludicrously incomplete. The most you can do is `os.execute("./craftOS.sh")`, which will load the WIP CC API environment.
 
 This repository is open for contributors who would like to put in a little elbow grease to further development along. Help is much appreciated! :D 
 
